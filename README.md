@@ -1,6 +1,6 @@
-# ngo_app
+# Ngo_app
 
-A new Flutter project.
+Cross-platform NGO app using Flutter.
 
 ## Getting Started
 
